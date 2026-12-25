@@ -6,7 +6,7 @@ This project is an Unreal Engine 5 environment featuring an interactive amusemen
 
 [![Watch Amusement Park UE5 Gameplay Demo (Muted)](demo/demo_preview.jpg)](demo/amusementpark_demo.mp4)
 
-**[Click here to watch the 75-second gameplay demo (muted MP4)](demo/amusementpark_demo.mp4)**
+**[Click here to watch the 75-second gameplay demo](demo/amusementpark_demo.mp4)**
 ## Features
 
 * Large amusement park level
